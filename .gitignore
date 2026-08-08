@@ -1,0 +1,17 @@
+.env
+
+node_modules/
+
+dist/
+
+build/
+
+*.log
+
+coverage/
+
+.vscode/
+
+.idea/
+
+.DS_Store
