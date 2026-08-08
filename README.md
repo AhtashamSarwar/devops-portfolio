@@ -15,5 +15,3 @@ This repository contains real-world DevOps projects that demonstrate deployment,
 - Caddy
 - Monitoring
 - Production Deployment
-
-More projects will be added regularly.
